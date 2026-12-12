@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="472" viewBox="0 0 960 472" role="img" aria-label="Mansoor Syed: IT Infrastructure Analyst">
+<title>Mansoor Syed: IT Infrastructure Analyst</title>
+<style>
+/* Elements start hidden and animate in, so reduced motion must jump to the end state. */
+text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; }
+.ln { opacity: 0; animation: type .35s ease-out forwards; }
+.art { opacity: 0; animation: fade .8s ease-out .1s forwards; }
+.cursor { animation: blink 1s step-end infinite; }
+@keyframes type { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+@keyframes fade { to { opacity: 1; } }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; transform: none !important; }
+}
+</style>
+<defs><linearGradient id="mono" gradientUnits="userSpaceOnUse" x1="72" y1="190" x2="248" y2="302"><stop offset="0" stop-color="#1a7f37"/><stop offset="1" stop-color="#0969da"/></linearGradient></defs>
+
+<rect x="0.5" y="0.5" width="959" height="471" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 12.5a12 12 0 0 1 12-12h935a12 12 0 0 1 12 12V44H0.5z" fill="#f6f8fa"/>
+<line x1="0" y1="44" x2="960" y2="44" stroke="#d0d7de"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="480" y="27" text-anchor="middle" fill="#57606a" font-size="13">mans00rali@github — neofetch</text>
+<g class="art" shape-rendering="crispEdges"><rect x="72" y="190" width="16" height="16" fill="url(#mono)"/><rect x="136" y="190" width="16" height="16" fill="url(#mono)"/><rect x="72" y="206" width="32" height="16" fill="url(#mono)"/><rect x="120" y="206" width="32" height="16" fill="url(#mono)"/><rect x="72" y="222" width="16" height="16" fill="url(#mono)"/><rect x="104" y="222" width="16" height="16" fill="url(#mono)"/><rect x="136" y="222" width="16" height="16" fill="url(#mono)"/><rect x="72" y="238" width="16" height="16" fill="url(#mono)"/><rect x="104" y="238" width="16" height="16" fill="url(#mono)"/><rect x="136" y="238" width="16" height="16" fill="url(#mono)"/><rect x="72" y="254" width="16" height="16" fill="url(#mono)"/><rect x="136" y="254" width="16" height="16" fill="url(#mono)"/><rect x="72" y="270" width="16" height="16" fill="url(#mono)"/><rect x="136" y="270" width="16" height="16" fill="url(#mono)"/><rect x="72" y="286" width="16" height="16" fill="url(#mono)"/><rect x="136" y="286" width="16" height="16" fill="url(#mono)"/><rect x="184" y="190" width="64" height="16" fill="url(#mono)"/><rect x="168" y="206" width="16" height="16" fill="url(#mono)"/><rect x="168" y="222" width="16" height="16" fill="url(#mono)"/><rect x="184" y="238" width="48" height="16" fill="url(#mono)"/><rect x="232" y="254" width="16" height="16" fill="url(#mono)"/><rect x="232" y="270" width="16" height="16" fill="url(#mono)"/><rect x="168" y="286" width="64" height="16" fill="url(#mono)"/></g>
+<text class="ln" style="animation-delay:0.25s" x="360" y="92"><tspan fill="#1a7f37" font-weight="700">mans00rali@github</tspan></text>
+<text class="ln" style="animation-delay:0.37s" x="360" y="118" fill="#57606a">-----------------</text>
+<text class="ln" style="animation-delay:0.49s" x="360" y="144"><tspan fill="#0969da" font-weight="700">Role</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">IT Infrastructure Analyst</tspan></text>
+<text class="ln" style="animation-delay:0.61s" x="360" y="170"><tspan fill="#0969da" font-weight="700">Company</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">DXC Technology</tspan></text>
+<text class="ln" style="animation-delay:0.73s" x="360" y="196"><tspan fill="#0969da" font-weight="700">Location</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">Lafayette, IN</tspan></text>
+<text class="ln" style="animation-delay:0.85s" x="360" y="222"><tspan fill="#0969da" font-weight="700">Uptime</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">5 years shipping software</tspan></text>
+<text class="ln" style="animation-delay:0.97s" x="360" y="248"><tspan fill="#0969da" font-weight="700">Current</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">IT Infrastructure Analyst · Jun 2026 – Present</tspan></text>
+<text class="ln" style="animation-delay:1.09s" x="360" y="274"><tspan fill="#0969da" font-weight="700">Languages</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">PowerShell, Bash, PHP, CSS, Python</tspan></text>
+<text class="ln" style="animation-delay:1.21s" x="360" y="300"><tspan fill="#0969da" font-weight="700">Stack</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">VMware vSphere, Hyper-V, Azure, AWS, Azure Virtual Ma…</tspan></text>
+<text class="ln" style="animation-delay:1.33s" x="360" y="326"><tspan fill="#0969da" font-weight="700">Focus</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">Infrastructure systems and LLM-powered operational to…</tspan></text>
+<text class="ln" style="animation-delay:1.45s" x="360" y="352"><tspan fill="#0969da" font-weight="700">Education</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">Master of Science in Information Technology (AI C…</tspan></text>
+<text class="ln" style="animation-delay:1.57s" x="360" y="378"><tspan fill="#0969da" font-weight="700">GitHub</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">11 repos · 0 stars</tspan></text>
+<text class="ln" style="animation-delay:1.69s" x="360" y="404"><tspan fill="#0969da" font-weight="700">Contact</tspan><tspan fill="#57606a">: </tspan><tspan fill="#24292f">mansoorsyed.dev@gmail.com</tspan></text>
+<rect class="ln" style="animation-delay:1.81s" x="360" y="420" width="26" height="18" rx="3" fill="#f85149"/><rect class="ln" style="animation-delay:1.81s" x="390" y="420" width="26" height="18" rx="3" fill="#d29922"/><rect class="ln" style="animation-delay:1.81s" x="420" y="420" width="26" height="18" rx="3" fill="#3fb950"/><rect class="ln" style="animation-delay:1.81s" x="450" y="420" width="26" height="18" rx="3" fill="#58a6ff"/><rect class="ln" style="animation-delay:1.81s" x="480" y="420" width="26" height="18" rx="3" fill="#bc8cff"/><rect class="ln" style="animation-delay:1.81s" x="510" y="420" width="26" height="18" rx="3" fill="#39c5cf"/><rect class="ln" style="animation-delay:1.81s" x="540" y="420" width="26" height="18" rx="3" fill="#f0f6fc"/><rect class="ln" style="animation-delay:1.81s" x="570" y="420" width="26" height="18" rx="3" fill="#6e7681"/>
+<text class="ln" style="animation-delay:1.93s" x="360" y="466" fill="#1a7f37">❯ <tspan class="cursor" fill="#24292f">▌</tspan></text>
+</svg>
